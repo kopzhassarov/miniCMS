@@ -1,1 +1,1 @@
-# miniCMS
+# Econ-2
